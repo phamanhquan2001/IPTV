@@ -1,9 +1,28 @@
 #EXTM3U url-tvg="https://lichphatsong.io.vn/epg.xml"
 
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Hololive
+https://www.youtube.com/@hololive/live
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Auckland, NZ
+https://www.youtube.com/@aucklandviaduct/live
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Sydney Harbour (Australia)
+https://www.youtube.com/watch?v=5uZa3-RMFos
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Tokyo (Shibuya Crossings)
+https://www.youtube.com/watch?v=dfVK7ld38Ys
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Dongdaemun Plaza (Seoul)
+https://www.youtube.com/@DDPLiveSeoul/live
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from London (UK)
+https://www.youtube.com/watch?v=P-NlDyi02LM
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Times Square (NYC)
+https://www.youtube.com/watch?v=KHy_n-EMWY8
+
 #EXTINF:-1 tvg-id="vtv2-hd" group-title="2026 Arena of Valor Intl Championship Live",Vietnamese
 https://www.youtube.com/@LienQuanMobilesportsGarena/live
 #EXTINF:-1 tvg-id="vtv2-hd" group-title="2026 Arena of Valor Intl Championship Live",ROV (Thai)
 https://www.youtube.com/@garenarovthai/live
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="2026 Arena of Valor Intl Championship Live",Live Cam from HCMC
+https://livevn.piepme.com/camhls/14789.a6a2cdaedb0e4a62b8307d232370f4ff.m3u8
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="2026 Arena of Valor Intl Championship Live",Live Cam from Bangkok City
+https://www.youtube.com/@Tahug/live
 
 #EXTINF:-1 tvg-id="vtv2-hd" group-title="PUBG United 2026 Live",PUBG Battlegrounds EN (PGC 2026)
 https://www.twitch.tv/pubg_battlegrounds
@@ -17,8 +36,6 @@ https://www.youtube.com/@PMJL_official/live
 https://www.youtube.com/@PUBGMOBILEEsportsPakistan/live
 #EXTINF:-1 tvg-id="vtv2-hd" group-title="PUBG United 2026 Live",Live Camera from Rize City Square
 https://www.youtube.com/watch?v=ffaZExAkVC8
-
-
 
 #EXTINF:-1 tvg-id="htvthethaohd" group-title="2026 Hololive Wacha Wacha Highschool National Sports Games Festival Live" tvg-logo="https://collabo-cafe.com/wp-content/uploads/hololive-event-wacha-wacha-gakuensai-keio-arena-2026-eyecatch.jpg",VTV6 - National Sports Channel
 https://vmttv.dpdns.org/tv360/?id=vtv6
