@@ -177,9 +177,15 @@ https://www.youtube.com/@Bomman/live
 https://www.youtube.com/@HoushouMarine/live
 #EXTINF:-1 group-title="Hololive",Usaka Pekora
 https://www.youtube.com/@usadapekora/live
-#EXTINF:-1 group-title="Hololive",Juufuutei Raden
+#EXTINF:-1 group-title="Hololive REGLOSS",Juufuutei Raden
 https://www.youtube.com/@JuufuuteiRaden/live
-#EXTINF:-1 group-title="Hololive",Inugaki Korone
+#EXTINF:-1 group-title="Hololive REGLOSS",Todoroki Hajime
+https://www.youtube.com/channel/UC1iA6_NT4mtAcIII6ygrvCw/live
+#EXTINF:-1 group-title="Hololive REGLOSS",Ichijou Ririka
+https://www.youtube.com/channel/UCtyWhCj3AqKh2dXctLkDtng/live
+#EXTINF:-1 group-title="Hololive REGLOSS",Otonose Kanade
+https://www.youtube.com/channel/UCWQtYtq9EOB4-I5P-3fh8lA/live
+#EXTINF:-1 group-title="Hololive",Inugami Korone
 https://www.youtube.com/@InugamiKorone/live
 #EXTINF:-1 group-title="Hololive",Oozora Subaru
 https://www.youtube.com/@OozoraSubaru/live
@@ -191,8 +197,6 @@ https://www.youtube.com/channel/UC-hM6YJuNYVAmUWxeIr9FeA/live
 https://www.youtube.com/channel/UC5CwaMl1eIgY8h02uZw7u8A/live
 #EXTINF:-1 group-title="Hololive",Nekomata Okayu
 https://www.youtube.com/channel/UCvaTdHTWBGv3MKj3KVqJVCw/live
-#EXTINF:-1 group-title="Hololive",Minato Aqua
-https://www.youtube.com/channel/UC1opHUrw8rvnsadT-iGp7Cg/live
 #EXTINF:-1 group-title="Hololive",Shirogane Noel
 https://www.youtube.com/channel/UCdyqAaZDKHXg4Ahi7VENThQ/live
 #EXTINF:-1 group-title="Hololive",Tsunomaki Watame
@@ -225,8 +229,6 @@ https://www.youtube.com/channel/UCDqI2jOz0weumE8s7paEk6g/live
 https://www.youtube.com/channel/UCvInZx9h3jC2JzsIzoOebWg/live
 #EXTINF:-1 group-title="Hololive",Kazama Iroha
 https://www.youtube.com/channel/UC_vMYWcDjmfdpH6r4TTn1MQ/live
-#EXTINF:-1 group-title="Hololive",Todoroki Hajime
-https://www.youtube.com/channel/UC1iA6_NT4mtAcIII6ygrvCw/live
 #EXTINF:-1 group-title="Hololive",Takane Lui
 https://www.youtube.com/channel/UCs9_O1tRPMQTHQ-N_L6FU2g/live
 #EXTINF:-1 group-title="Hololive",Yuzuki Choco
@@ -235,16 +237,6 @@ https://www.youtube.com/channel/UC1suqwovbL1kzsoaZgFZLKg/live
 https://www.youtube.com/channel/UCa9Y57gfeY0Zro_noHRVrnw/live
 #EXTINF:-1 group-title="Hololive",Rosenthal Aki
 https://www.youtube.com/channel/UCFTLzh12_nrtzqBPsTCqenA/live
-#EXTINF:-1 group-title="Hololive",Otonose Kanade
-https://www.youtube.com/channel/UCWQtYtq9EOB4-I5P-3fh8lA/live
-#EXTINF:-1 group-title="Hololive",Ichijou Ririka
-https://www.youtube.com/channel/UCtyWhCj3AqKh2dXctLkDtng/live
-#EXTINF:-1 group-title="Hololive",Mizumiya Su
-https://www.youtube.com/channel/UCjk2nKmHzgH5Xy-C5qYRd5A/live
-#EXTINF:-1 group-title="Hololive",Koganei Niko
-https://www.youtube.com/channel/UCuI_opAVX6qbxZY-a-AxFuQ/live
-#EXTINF:-1 group-title="Hololive",Rindo Chihaya
-https://www.youtube.com/channel/UCKMWFR6lAstLa7Vbf5dH7ig/live
 #EXTINF:-1 group-title="Hololive",Kureiji Ollie (ID)
 https://www.youtube.com/channel/UCYz_5n-uDuChHtLo7My1HnQ/live
 #EXTINF:-1 group-title="Hololive",Ayunda Risu (ID)
@@ -267,6 +259,7 @@ https://www.youtube.com/channel/UCZLZ8Jjx_RN2CXloOmgTHVg/live
 https://www.youtube.com/channel/UCL_qhgtOy0dy1Agp8vkySQg/live
 #EXTINF:-1 group-title="Hololive",Takanashi Kiara (EN)
 https://www.youtube.com/@TakanashiKiara/live
+https://www.twitch.tv/kiara
 #EXTINF:-1 group-title="Hololive",Ninomae Ina'nis (EN)
 https://www.youtube.com/channel/UCMwGHR0BTZuLsmjY_NT5Pwg/live
 #EXTINF:-1 group-title="Hololive",IRyS (EN)
@@ -282,7 +275,7 @@ https://www.youtube.com/channel/UCgnfPPb9JI3e9A4cXHnWbyg/live
 #EXTINF:-1 group-title="Hololive",Nerissa Ravencroft (EN)
 https://www.youtube.com/channel/UC_sFNM0z0MWm9A6WlKPuMMg/live
 #EXTINF:-1 group-title="Hololive",FWMC - Fuwawa Abyssgard and Mococo Abyssgard (EN)
-https://www.youtube.com/channel/UCt9H_RpQzhxzlyBxFqrdHqA
+https://www.youtube.com/channel/UCt9H_RpQzhxzlyBxFqrdHqA/live
 #EXTINF:-1 group-title="Hololive",Gigi Murin (EN)
 https://www.youtube.com/channel/UCDHABijvPBnJm7F-KlNME3w/live
 #EXTINF:-1 group-title="Hololive",Cecilia Immergreen (EN)
@@ -291,45 +284,47 @@ https://www.youtube.com/channel/UCvN5h1ShZtc7nly3pezRayg/live
 https://www.youtube.com/channel/UCl69AEx4MdqMZH7Jtsm7Tig/live
 #EXTINF:-1 group-title="Hololive",Elizabeth Rose Bloodflame (EN)
 https://www.youtube.com/channel/UCW5uhrG1eCBYditmhL0Ykjw/live
-#EXTINF:-1 group-title="Hololive",Astel Leda
+#EXTINF:-1 group-title="Holostars",Astel Leda
 https://www.youtube.com/channel/UCNVEsYbiZjH5QLmGeSgTSzg/live
-#EXTINF:-1 group-title="Hololive",Izuru Kanade
+#EXTINF:-1 group-title="Holostars",Izuru Kanade
 https://www.youtube.com/channel/UCZgOv3YDEs-ZnZWDYVwJdmA/live
-#EXTINF:-1 group-title="Hololive",Oga
+#EXTINF:-1 group-title="Holostars",Aragami Oga
 https://www.youtube.com/channel/UCwL7dgTxKo8Y4RFIKWaf8gA/live
-#EXTINF:-1 group-title="Hololive",Fuma
+#EXTINF:-1 group-title="Holostars",Yatogami Fuma
 https://www.youtube.com/channel/UCc88OV45ICgHbn3ZqLLb52w/live
-#EXTINF:-1 group-title="Hololive",Fuyu
+#EXTINF:-1 group-title="Holostars",Utsugi Fuyu
 https://www.youtube.com/channel/UCgRqGV1gBf2Esxh0Tz1vxzw/live
-#EXTINF:-1 group-title="Hololive",Axel Syrios
+#EXTINF:-1 group-title="Holostars",Axel Syrios (EN)
 https://www.youtube.com/channel/UC2hx0xVkMoHGWijwr_lA01w/live
-#EXTINF:-1 group-title="Hololive",Regis Altare
+#EXTINF:-1 group-title="Holostars",Regis Altare (EN)
 https://www.youtube.com/channel/UCyxtGMdWlURZ30WSnEjDOQw/live
-#EXTINF:-1 group-title="Hololive",Machina X Flayon
+#EXTINF:-1 group-title="Holostars",Machina X Flayon (EN)
 https://www.youtube.com/channel/UC060r4zABV18vcahAWR1n7w/live
-#EXTINF:-1 group-title="Hololive",Bazoin Hakka
+#EXTINF:-1 group-title="Holostars",Bazoin Hakka (EN)
 https://www.youtube.com/channel/UC7gxU6NXjKF1LrgOddPzgTw/live
-#EXTINF:-1 group-title="Hololive",Gavis Bettel
+#EXTINF:-1 group-title="Holostars",Gavis Bettel (EN)
 https://www.youtube.com/channel/UCHP4f7G2dWD4qib7BMatGAw/live
-#EXTINF:-1 group-title="Hololive",Shinji Joshuri
+#EXTINF:-1 group-title="Holostars",Shinji Joshuri (EN)
 https://www.youtube.com/channel/UCMqGG8BRAiI1lJfKOpETM_w/live
-#EXTINF:-1 group-title="Hololive",Crimzon Ruze
+#EXTINF:-1 group-title="Holostars",Crimzon Ruze (EN)
 https://www.youtube.com/channel/UCajbFh6e_R8QZdHAMbbi4rQ/live
-#EXTINF:-1 group-title="Hololive",Jutard T Rexford
+#EXTINF:-1 group-title="Holostars",Jutard T Rexford (EN)
 https://www.youtube.com/channel/UCTVSOgYuSWmNAt-lnJPkEEw/live
-#EXTINF:-1 group-title="Hololive",Goldbullet
+#EXTINF:-1 group-title="Holostars",Goldbullet (EN)
 https://www.youtube.com/channel/UCJv02SHZgav7Mv3V0kBOR8Q/live
-#EXTINF:-1 group-title="Hololive",Octavio
+#EXTINF:-1 group-title="Holostars",Octavio (EN)
 https://www.youtube.com/channel/UCLk1hcmxg8rJ3Nm1_GvxTRA/live
-#EXTINF:-1 group-title="Hololive",Isaki Riona
+#EXTINF:-1 group-title="Hololive FLOW GLOW",Isaki Riona
 https://www.youtube.com/channel/UC9LSiN9hXI55svYEBrrK-tw/live
-#EXTINF:-1 group-title="Hololive",Kikirara Vivi
+#EXTINF:-1 group-title="Hololive FLOW GLOW",Kikirara Vivi
 https://www.youtube.com/channel/UCGzTVXqMQHa4AgJVJIVvtDQ
-#EXTINF:-1 group-title="Hololive",Mizumiya Su
+#EXTINF:-1 group-title="Hololive FLOW GLOW",Mizumiya Su
 https://www.youtube.com/@MizumiyaSu/live
-#EXTINF:-1 group-title="Hololive",Rindo Chihaya
+#EXTINF:-1 group-title="Hololive FLOW GLOW",Rindo Chihaya
 https://www.youtube.com/channel/UCKMWFR6lAstLa7Vbf5dH7ig/live
-#EXTINF:-1 group-title="Hololive",Hololive Asobi Mawaritai
+#EXTINF:-1 group-title="Hololive FLOW GLOW",Koganei Niko
+https://www.youtube.com/channel/UCuI_opAVX6qbxZY-a-AxFuQ/live
+#EXTINF:-1 group-title="Hololive",Hololive Asobi Majiwaritai
 https://www.youtube.com/@hololive_ASOBIMAWARITAI/live
 #EXTINF:-1 group-title="Hololive",Aichichi Mela
 https://www.youtube.com/@AchichiMela/live
@@ -423,3 +418,26 @@ https://www.youtube.com/@meiingoo/live
 https://www.youtube.com/@Aosorapopo_arp/live
 #EXTINF:-1 group-title="VTuber Live",Aoi Crescent
 https://www.youtube.com/@AoiCrescent_ARP/live
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",DELUTAYA (Mano Aloe)
+https://www.twitch.tv/delutaya_ch
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",Mizuchima Komori (DEV_IS REGLOSS Hiodoshi Ao)
+https://www.youtube.com/@mizuchimakomori/live
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",KSON On Air (Kiryu Coco)
+https://www.youtube.com/c/ksonONAIR/live
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",Yubari Rei (A-Chan)
+https://www.youtube.com/@YubariRei/live
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",Yuuki Sakuna (Minato Aqua)
+https://www.youtube.com/@%E7%B5%90%E5%9F%8E%E3%81%95%E3%81%8F%E3%81%AA/live
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",Weatherplanet Amagai Ruka (Sakamata Chloe)
+https://www.youtube.com/channel/UClS3cnIUM9yzsBPQzeyX_8Q/live
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",Kurageu Roa (Murasaki Shion)
+https://www.youtube.com/@KurageuRoa/live
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",Mikeneko (Uruha Rushia)
+https://www.youtube.com/@mikenekoko/live
+https://www.twitch.tv/nekoko88
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",Shachimu aka Shachitoo (Nanashi Mumei) (EN)
+https://www.youtube.com/@shachimu/live
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",Saba Sameko (Gawr Gura) (EN)
+https://www.youtube.com/@SamekoSaba/live
+#EXTINF:-1 group-title="EX Graduated Hololive VTuber",Nimi Nightmare (Ceres Fauna) (EN)
+https://www.youtube.com/@niminightmare/live
