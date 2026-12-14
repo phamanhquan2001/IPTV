@@ -207,6 +207,7 @@ https://www.youtube.com/channel/UC7fk0CB07ly8oSl0aqKkqFg/live
 https://www.youtube.com/channel/UC1CfXB_kRs3C-zaeTG3oGyg/live
 #EXTINF:-1 group-title="Hololive",Tokoyami Towa
 https://www.youtube.com/channel/UC1uv2Oq6kNxgATlCiez59hw/live
+https://www.twitch.tv/tokoyamitowa_holo
 #EXTINF:-1 group-title="Hololive",Natsuiro Matsuri
 https://www.youtube.com/channel/UCQ0UDLQCjY0rmuxCDE38FGg/live
 #EXTINF:-1 group-title="Hololive",Shishiro Botan
@@ -282,12 +283,15 @@ https://www.youtube.com/channel/UCDHABijvPBnJm7F-KlNME3w/live
 https://www.youtube.com/channel/UCvN5h1ShZtc7nly3pezRayg/live
 #EXTINF:-1 group-title="Hololive",Raora Panthera (EN)
 https://www.youtube.com/channel/UCl69AEx4MdqMZH7Jtsm7Tig/live
+https://www.twitch.tv/raora
 #EXTINF:-1 group-title="Hololive",Elizabeth Rose Bloodflame (EN)
 https://www.youtube.com/channel/UCW5uhrG1eCBYditmhL0Ykjw/live
+https://www.twitch.tv/elizabethrosebloodflame
 #EXTINF:-1 group-title="Holostars",Astel Leda
 https://www.youtube.com/channel/UCNVEsYbiZjH5QLmGeSgTSzg/live
 #EXTINF:-1 group-title="Holostars",Izuru Kanade
 https://www.youtube.com/channel/UCZgOv3YDEs-ZnZWDYVwJdmA/live
+https://www.twitch.tv/kanadeizuru_holostars
 #EXTINF:-1 group-title="Holostars",Aragami Oga
 https://www.youtube.com/channel/UCwL7dgTxKo8Y4RFIKWaf8gA/live
 #EXTINF:-1 group-title="Holostars",Yatogami Fuma
@@ -338,14 +342,8 @@ https://www.youtube.com/@HyakutoKyoko/live
 https://www.youtube.com/channel/UCozx5csNhCx1wsVq3SZVkBQ/live
 #EXTINF:-1 group-title="VTuber Live",Tabino Sora (Theo Dòng Thời Sự)
 https://www.youtube.com/@tabino_sora_/live
-#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Sendo Yuuhi (VSPO! Team)
+#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Sendo Yuuhi
 https://www.youtube.com/@sendoyuuhi/live
-#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Narin Mikure (VSPO! Team)
-https://www.youtube.com/@narinmikure/live
-#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Jira Jisaki (VSPO! Team)
-https://www.youtube.com/@jirajisaki/live
-#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Suzukami Eris
-https://www.youtube.com/@erissuzukami/live
 #EXTINF:-1 group-title="VSPO! Virtual eSports Project",Tachibana Hinano
 https://www.youtube.com/channel/UCvUc0m317LWTTPZoBQV479A/live
 #EXTINF:-1 group-title="VSPO! Virtual eSports Project",Komori Meto
@@ -384,8 +382,6 @@ https://www.twitch.tv/ren_kisaragi__
 https://www.twitch.tv/akarindao
 #EXTINF:-1 group-title="VSPO! Virtual eSports Project",Shiranami Ramune
 https://www.twitch.tv/ramuneshiranami
-#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Kuroha Arya
-https://www.youtube.com/channel/UCLlJpxXt6L5d-XQ0cDdIyDQ/live
 #EXTINF:-1 group-title="VSPO! Virtual eSports Project",Kogara Toto
 https://www.youtube.com/channel/UCgTzsBI0DIRopMylJEDqnog/live
 #EXTINF:-1 group-title="VSPO! Virtual eSports Project",Choya Hanabi
@@ -394,12 +390,20 @@ https://www.youtube.com/channel/UCL9hJsdk9eQa0IlWbFB2oRg/live
 https://www.youtube.com/channel/UC2xXx1m1jeL0W84_0jTg-Yw/live
 #EXTINF:-1 group-title="VSPO! Virtual eSports Project",Tatsumaki Chise
 https://www.youtube.com/channel/UCoW8qQy80mKH0RJTKAK-nNA/live
-#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Aotsuki Remia
+#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Aotsuki Remia (EN)
 https://www.youtube.com/@RemiaAotsuki/live
-#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Kuroha Arya
+https://www.twitch.tv/remiaaotsuki/
+#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Kuroha Arya (EN)
 https://www.youtube.com/@aryakuroha/live
-#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Riko Solari
+https://www.twitch.tv/aryakuroha
+#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Riko Solari (EN)
 https://www.youtube.com/@rikosolari/live
+#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Narin Mikure (EN)
+https://www.youtube.com/@narinmikure/live
+#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Jira Jisaki (EN)
+https://www.youtube.com/@jirajisaki/live
+#EXTINF:-1 group-title="VSPO! Virtual eSports Project",Suzukami Eris (EN)
+https://www.youtube.com/@erissuzukami/live
 #EXTINF:-1 group-title="VSPO! Virtual eSports Project",Umezono Juno
 https://www.youtube.com/channel/UCRJV_1aV4aZjFAEUn6o5arw/live
 #EXTINF:-1 group-title="VSPO! Virtual eSports Project",Amayui Moka
