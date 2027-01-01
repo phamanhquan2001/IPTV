@@ -1,24 +1,11 @@
 #EXTM3U url-tvg="https://lichphatsong.io.vn/epg.xml"
 
-#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Hololive
-https://www.youtube.com/@hololive/live
-#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Auckland, NZ
-https://www.youtube.com/@aucklandviaduct/live
-#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Sydney Harbour (Australia)
-https://www.youtube.com/watch?v=5uZa3-RMFos
-#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Tokyo (Shibuya Crossings)
-https://www.youtube.com/watch?v=dfVK7ld38Ys
-#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Dongdaemun Plaza (Seoul)
-https://www.youtube.com/@DDPLiveSeoul/live
-#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from London (UK)
-https://www.youtube.com/watch?v=P-NlDyi02LM
-#EXTINF:-1 tvg-id="vtv2-hd" group-title="Hololive Countdown Live 2026-2027",Live Camera from Times Square (NYC)
-https://www.youtube.com/watch?v=KHy_n-EMWY8
-
-#EXTINF:-1 tvg-id="vtv2-hd" group-title="MLBB M8 World Championship Live",MLBB eSports
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="MLBB M8 World Championship Live",MLBB eSports (English)
 https://www.youtube.com/@MLBBEsportsofficial/live
 #EXTINF:-1 tvg-id="vtv2-hd" group-title="MLBB M8 World Championship Live",Live Camera from Rize City Square
 https://www.youtube.com/watch?v=ffaZExAkVC8
+#EXTINF:-1 tvg-id="vtv2-hd" group-title="MLBB M8 World Championship Live",Live Camera from Bangkok
+https://www.youtube.com/@Tahug/live
 
 #Live Police Chases by Neverness to Everness Police Chase Show
 #EXTINF:-1 group-title="Live Police Chases" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b8/Neverness-to-everness_cover.jpg",NTE Live Police Chases
